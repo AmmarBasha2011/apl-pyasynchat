@@ -1,20 +1,20 @@
 {
-  "name": "pyasynchat",
-  "package": "pyasynchat",
-  "version": "1.0.0",
-  "title": "مكتبة pyasynchat — مكتبة asynchat للغة APL للغة APL",
-  "description": "مكتبة asynchat للغة APL. كلمات عربية للغة APL تلف حزمة asynchat.",
-  "entry": "pyasynchat_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyasynchat"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyasynchat"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyasynchat"
+ "name": "pyasynchat",
+ "package": "pyasynchat",
+ "version": "1.0.0",
+ "title": "مكتبة pyasynchat للغة APL",
+ "description": "مكتبة asynchat للغة APL. كلمات عربية للغة APL تلف حزمة asynchat.",
+ "entry": "pyasynchat_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyasynchat"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyasynchat"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyasynchat"
 }
